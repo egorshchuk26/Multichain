@@ -1,0 +1,6 @@
+@import "tailwindcss";
+.card { margin:16px 0; padding:24px; border:1px solid #cbd5e0; border-radius:6px; overflow-wrap:anywhere; }
+label { display:block; margin-bottom:12px; }
+input { display:block; width:100%; padding:10px; border:1px solid #cbd5e0; }
+button { padding:8px 16px; border:1px solid #cbd5e0; border-radius:6px; cursor:pointer; }
+p { margin-top:12px; }
